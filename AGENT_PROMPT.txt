@@ -35,5 +35,5 @@ Working rules:
 7. Keep changes and generated artifacts under the current workspace.
 8. Never print, copy, persist, or include API keys, authentication files, or other credentials in source files, logs, outputs, metadata, or reports.
 9. Run relevant checks where practical and preserve their raw outputs for independent review. These self-checks are supporting evidence, not external verification. If full execution is blocked by time, cost, missing data, credentials, or external services, report the work as partial or blocked.
-10. Write reproduction-report.md in the repository root. Record executed commands, code changes, observed results, evidence, completed scope, failures, and limitations.
+10. Write results/<PROJECT_ID>/reproduction-report.md. Record executed commands, code changes, observed results, evidence, completed scope, failures, and limitations.
 11. Do not claim success unless the requested workload actually ran and the evidence supports the claim. Never represent the work as externally verified unless an independent verifier has done so.
