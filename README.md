@@ -2,7 +2,7 @@
 
 # ReproBoundary
 
-**How Reliably Can Coding Agents Reproduce AI Research Papers?**
+**An Agent Capability Boundary Benchmark for Complex Paper-to-Code Reproduction**
 
 [![Website](https://img.shields.io/badge/website-reproboundary.github.io-12213f)](https://reproboundary.github.io/)
 [![Dataset](https://img.shields.io/badge/Hugging%20Face-423%20execution%20traces-FFD21E)](https://huggingface.co/datasets/SupingSun/ReproBoundary-Execution-Trajectories)
